@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:3000/test
+method: POST
+body:
+  type: json
+  content: '{"name":"honey"}'
+order: 1000
