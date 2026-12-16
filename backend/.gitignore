@@ -1,1 +1,36 @@
-node_modules
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+
+# Dependencies and virtual environments
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+
+# Build outputs and caches
+dist/
+build/
+target/
+*.o
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
