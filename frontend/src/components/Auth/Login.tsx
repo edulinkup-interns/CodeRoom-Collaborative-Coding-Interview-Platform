@@ -1,5 +1,5 @@
 import React from 'react'
-import { LoginForm } from '../login-form'
+import { LoginForm } from '../shadcn/login-form'
 
 const Login = () => {
   return (
