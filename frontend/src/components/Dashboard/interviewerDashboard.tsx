@@ -1,6 +1,5 @@
-import React from 'react'
 
-const interviewerDashboard = () => {
+const InterviewerDashboard = () => {
   return (
     <div>
       this is interviewer dashboard 
@@ -8,4 +7,4 @@ const interviewerDashboard = () => {
   )
 }
 
-export default interviewerDashboard
+export default InterviewerDashboard

@@ -1,17 +1,13 @@
-import './App.css'
-import Login from './components/Auth/Login.tsx'
-import IntervieweeDashboard from './components/Dashboard/IntervieweeDashboard.tsx'
-import InterviewerDashboard from './components/Dashboard/interviewerDashboard.tsx'
+import { Route, Routes } from "react-router-dom"
+import Home from "./page/Home.page"
+import LoginPage from "./page/Login.page"
 
 function App() {
-
-
   return (
-  <>
-    <Login />
-    <IntervieweeDashboard/>
-    <InterviewerDashboard/>
-  </>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/login" element={<LoginPage />} />
+    </Routes>
   )
 }
 
