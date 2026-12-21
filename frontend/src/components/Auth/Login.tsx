@@ -1,4 +1,3 @@
-import React from 'react'
 import { LoginForm } from '../shadcn/login-form'
 
 const Login = () => {

@@ -1,20 +1,20 @@
-import { cn } from "cn"
+import { cn } from "@/lib/utils"
 
-import { Button } from "@/components/ui/button.tsx"
+import { Button } from "@/components/shadcn/button"
 import {
   Card,
   CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
-} from "@/components/ui/card.tsx"
+} from "@/components/shadcn/card"
 import {
   Field,
   FieldDescription,
   FieldGroup,
   FieldLabel,
-} from "@/components/ui/field.tsx"
-import { Input } from "@/components/ui/input.tsx"
+} from "@/components/shadcn/field"
+import { Input } from "@/components/shadcn/input"
 
 export function LoginForm({
   className,

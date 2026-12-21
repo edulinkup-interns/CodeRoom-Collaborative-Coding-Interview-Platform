@@ -1,13 +1,13 @@
-import './App.css'
-import Home from './page/Home.page.tsx'
+import { Route, Routes } from "react-router-dom"
+import Home from "./page/Home.page"
+import LoginPage from "./page/Login.page"
 
 function App() {
-
-
   return (
-  <>
-    <Home/>
-  </>
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/login" element={<LoginPage />} />
+    </Routes>
   )
 }
 

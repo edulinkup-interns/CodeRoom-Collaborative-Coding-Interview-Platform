@@ -1,9 +1,9 @@
 import { useMemo } from "react"
 import { cva, type VariantProps } from "class-variance-authority"
-import { cn } from "cn"
+import { cn } from "@/lib/utils"
 
-import { Label } from "@/components/ui/label.tsx"
-import { Separator } from "@/components/ui/separator.tsx"
+import { Label } from "@/components/shadcn/label"
+import { Separator } from "@/components/shadcn/separator"
 
 function FieldSet({ className, ...props }: React.ComponentProps<"fieldset">) {
   return (

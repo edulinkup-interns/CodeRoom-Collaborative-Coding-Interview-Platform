@@ -1,92 +1,31 @@
-import React from 'react'
-import { Link } from 'react-router-dom'
-import {
-    Menubar,
-    MenubarContent,
-    MenubarGroup,
-    MenubarItem,
-    MenubarMenu,
-    MenubarSeparator,
-    MenubarShortcut,
-    MenubarTrigger,
-} from "@/components/ui/menubar.tsx"
-
+import { Link } from "react-router-dom"
 import {
   NavigationMenu,
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
   navigationMenuTriggerStyle,
-} from "@/components/ui/navigation-menu.tsx"
-
-
+} from "@/components/shadcn/navigation-menu"
 
 const Home = () => {
-    return (
-        <nav className="flex justify-evenly w-full p-2">
+  return (
+    <nav className="flex w-full items-center justify-between p-2 px-6">
+      <h1 className="text-2xl font-semibold">CodeRoom</h1>
 
-            {/* title name */}
-            <div className=" text-black flex items-center justify-center text-center">
-                <h1 className="text-2xl">
-                    CodeRoom
-                </h1>
-            </div>
-
-
-            {/*  manu bar  */}
-            <Menubar className="">
-                <MenubarMenu>
-                    <MenubarTrigger>File</MenubarTrigger>
-                    <MenubarContent>
-                        <MenubarGroup>
-                            <MenubarItem>
-                                New Tab <MenubarShortcut>⌘T</MenubarShortcut>
-                            </MenubarItem>
-                            <MenubarItem>New Window</MenubarItem>
-                        </MenubarGroup>
-                        <MenubarSeparator />
-                        <MenubarGroup>
-                            <MenubarItem>Share</MenubarItem>
-                            <MenubarItem>Print</MenubarItem>
-                        </MenubarGroup>
-                    </MenubarContent>
-                </MenubarMenu>
-
-                <MenubarMenu>
-                    <MenubarTrigger>File</MenubarTrigger>
-                    <MenubarContent>
-                        <MenubarGroup>
-                            <MenubarItem>
-                                New Tab <MenubarShortcut>⌘T</MenubarShortcut>
-                            </MenubarItem>
-                            <MenubarItem>New Window</MenubarItem>
-                        </MenubarGroup>
-                        <MenubarSeparator />
-                        <MenubarGroup>
-                            <MenubarItem>Share</MenubarItem>
-                            <MenubarItem>Print</MenubarItem>
-                        </MenubarGroup>
-                    </MenubarContent>
-                </MenubarMenu>
-            </Menubar>
-
-
-
-            {/*  login button  */}
-            <NavigationMenu>
-      <NavigationMenuList>
-        <NavigationMenuItem>
-          <NavigationMenuLink
-            render={<Link href="/login" />}
-            className={navigationMenuTriggerStyle()}
-          >
-            Login
-          </NavigationMenuLink>
-        </NavigationMenuItem>
-      </NavigationMenuList>
-    </NavigationMenu>
-        </nav>
-    )
+      <NavigationMenu>
+        <NavigationMenuList>
+          <NavigationMenuItem>
+            <NavigationMenuLink
+              render={<Link to="/login" />}
+              className={navigationMenuTriggerStyle()}
+            >
+              Login
+            </NavigationMenuLink>
+          </NavigationMenuItem>
+        </NavigationMenuList>
+      </NavigationMenu>
+    </nav>
+  )
 }
 
 export default Home
