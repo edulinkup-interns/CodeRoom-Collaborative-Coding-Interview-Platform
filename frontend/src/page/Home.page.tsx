@@ -1,30 +1,39 @@
+
+import Header from "@/components/ui/header"
 import { Link } from "react-router-dom"
 import {
-  NavigationMenu,
-  NavigationMenuItem,
-  NavigationMenuLink,
-  NavigationMenuList,
-  navigationMenuTriggerStyle,
-} from "@/components/shadcn/navigation-menu"
+  Card,
+  CardAction,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/shadcn/card.tsx"
+import { Button } from "@/components/shadcn/button.tsx"
 
 const Home = () => {
   return (
-    <nav className="flex w-full items-center justify-between p-2 px-6">
-      <h1 className="text-2xl font-semibold">CodeRoom</h1>
+    <>
+      <Header />
 
-      <NavigationMenu>
-        <NavigationMenuList>
-          <NavigationMenuItem>
-            <NavigationMenuLink
-              render={<Link to="/login" />}
-              className={navigationMenuTriggerStyle()}
-            >
-              Login
-            </NavigationMenuLink>
-          </NavigationMenuItem>
-        </NavigationMenuList>
-      </NavigationMenu>
-    </nav>
+      <div className="flex w-full items-center justify-center p-4">
+        <Card>
+          <CardHeader>
+            <CardTitle className="align-text-top">New to CoodRoom?</CardTitle>
+
+          </CardHeader>
+          <CardContent>
+            <p>Thanks for joining CoodRoom! Get started by creating your first project.</p>
+          </CardContent>
+          <CardFooter>
+            <Button>
+              <Link to="/register">Register </Link>
+            </Button>
+          </CardFooter>
+        </Card>
+      </div>
+    </>
   )
 }
 
