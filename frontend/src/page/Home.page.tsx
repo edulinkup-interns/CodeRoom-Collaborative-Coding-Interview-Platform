@@ -28,7 +28,7 @@ const Home = () => {
           </CardContent>
           <CardFooter>
             <Button>
-              <Link to="/signIn">Sign In</Link>
+              <Link to="/register">Register </Link>
             </Button>
           </CardFooter>
         </Card>
